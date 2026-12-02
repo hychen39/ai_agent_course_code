@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+      "agent_with_memory": "./agent_with_memory.py:react_agent",
+      "hot_path_trustcall": "./hot_path_trustcall.py:app"
+  },
+  "env": "../.env"
+}
